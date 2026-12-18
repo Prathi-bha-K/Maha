@@ -1,0 +1,12 @@
+{
+  "name": "maha-personal-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Maha R",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
